@@ -610,10 +610,87 @@ jobs:
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: win_64_cuda_compiler_version12.9python3.11.____cpython
+          - CONFIG: osx_arm64_python3.11.____cpython
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_python3.12.____cpython
+            STORE_BUILD_ARTIFACTS: False
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_python3.13.____cp313
+            STORE_BUILD_ARTIFACTS: False
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_python3.14.____cp314
+            STORE_BUILD_ARTIFACTS: False
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_python3.14.____cp314t
+            STORE_BUILD_ARTIFACTS: False
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_python3.15.____cp315
+            STORE_BUILD_ARTIFACTS: False
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: osx_arm64_python3.15.____cp315t
+            STORE_BUILD_ARTIFACTS: False
+            UPLOAD_PACKAGES: True
+            build_workspace_dir: /opt/conda-bld
+            docker_run_args: 
+            free_disk_space: skip
+            os: macos
+            pagefile_size: 0
+            resize_partitions: False
+            runs_on: ['macos-15']
+            tools_install_dir: ~/miniforge3
+          - CONFIG: win_64_cuda_compiler_version12.9python3.11.____cpython
+            CF_BUILD_PLATFORM: win-64
+            STORE_BUILD_ARTIFACTS: False
+            UPLOAD_PACKAGES: True
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -623,9 +700,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version12.9python3.12.____cpython
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -635,9 +712,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version12.9python3.13.____cp313
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -647,9 +724,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version12.9python3.14.____cp314
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -659,9 +736,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version12.9python3.14.____cp314t
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -671,9 +748,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version12.9python3.15.____cp315
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -683,9 +760,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version12.9python3.15.____cp315t
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -695,9 +772,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version13.4python3.11.____cpython
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -707,9 +784,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version13.4python3.12.____cpython
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -719,9 +796,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version13.4python3.13.____cp313
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -731,9 +808,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version13.4python3.14.____cp314
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -743,9 +820,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version13.4python3.14.____cp314t
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -755,9 +832,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version13.4python3.15.____cp315
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -767,9 +844,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_version13.4python3.15.____cp315t
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -779,9 +856,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_versionNonepython3.11.____cpython
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -791,9 +868,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_versionNonepython3.12.____cpython
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -803,9 +880,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_versionNonepython3.13.____cp313
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -815,9 +892,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_versionNonepython3.14.____cp314
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -827,9 +904,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_versionNonepython3.14.____cp314t
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -839,9 +916,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_versionNonepython3.15.____cp315
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -851,9 +928,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_cuda_compiler_versionNonepython3.15.____cp315t
+            CF_BUILD_PLATFORM: win-64
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_platform: win-64
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
             free_disk_space: skip
@@ -948,7 +1025,7 @@ jobs:
         set "sha=%GITHUB_SHA%"
         call ".scripts\run_win_build.bat"
       env:
-        BUILD_PLATFORM: ${{ matrix.build_platform }}
+        CF_BUILD_PLATFORM: ${{ matrix.CF_BUILD_PLATFORM }}
         CI: github_actions
         CONDA_BLD_PATH: ${{ matrix.build_workspace_dir }}
         CONFIG: ${{ matrix.CONFIG }}
