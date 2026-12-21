@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
 context:
-  version: "1.20.0"
+  version: "1.20.1"
   # ensure arm_variant_type gets detected as a used variable
   touch_arm_variant_type: ${{ arm_variant_type | default("") }}
 
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/NVIDIA/warp/archive/refs/tags/v${{ version }}.zip
-  sha256: b66e707892017e263b8c259dea7e4a75aef0581dffc42b762555d28bcdc9de76
+  sha256: 72ac59c59886d5026f1d745c09063e63bff5c343da8d0b768950af9ce2f8c512
   patches:
     - 0001-glibc-compat.patch
 
